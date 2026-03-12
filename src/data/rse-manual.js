@@ -107,6 +107,7 @@ export const nationalEvolutionIds = [
   178, // Xatu        ← Natu
   180, // Flaaffy     ← Mareep
   181, // Ampharos    ← Flaaffy
+  183, // Marill      ← Azurill
   184, // Azumarill   ← Marill
   188, // Skiploom    ← Hoppip
   189, // Jumpluff    ← Skiploom
@@ -133,6 +134,7 @@ export const gen3TypeOverrides = {
   176: ['normal', 'flying'],// Togetic:    Fairy/Flying → Normal/Flying
   183: ['water'],           // Marill:     Water/Fairy → Water
   184: ['water'],           // Azumarill:  Water/Fairy → Water
+  298: ['normal'],          // Azurill:    Normal/Fairy → Normal
   // Gen 3 new Pokémon
   280: ['psychic'],         // Ralts:      Psychic/Fairy → Psychic
   281: ['psychic'],         // Kirlia:     Psychic/Fairy → Psychic

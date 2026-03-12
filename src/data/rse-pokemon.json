@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-03-11T21:29:15.213Z",
+  "generatedAt": "2026-03-12T03:07:39.295Z",
   "hoennCount": 135,
   "nationalCount": 88,
   "locations": [
@@ -30822,8 +30822,7 @@
       "id": 298,
       "name": "azurill",
       "types": [
-        "normal",
-        "fairy"
+        "normal"
       ],
       "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-iii/ruby-sapphire/298.png",
       "cry": "https://raw.githubusercontent.com/PokeAPI/cries/main/cries/pokemon/legacy/298.ogg",
